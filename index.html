@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Modern Davet | Premium Dijital Davetiye</title>
+  <meta name="description" content="Modern Davet ile müzikli, animasyonlu, fotoğraf yüklemeli ve premium dijital düğün davetiyeleri. Davetiye-1, Davetiye-2 ve Davetiye-3 paketleri." />
+
+  <meta property="og:title" content="Modern Davet | Premium Dijital Davetiye" />
+  <meta property="og:description" content="Bir linkten fazlası. Premium dijital davetiyeler, müzik, animasyon, RSVP, fotoğraf yükleme ve özel tasarım." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-preview.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <audio id="siteMusic" loop preload="auto">
+    <source src="./music.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="site-music-btn" id="siteMusicBtn" type="button">♪ Müzik Aç</button>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="brand-mark brand-logo"><img src="./modern-davet-logo-transparent.png" alt="Modern Davet Logo"></div>
+      <p>Modern Davet hazırlanıyor...</p>
+    </div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="grain"></div>
+  <div class="particle-layer" id="particleLayer"></div>
+
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="logo logo-img"><img src="./modern-davet-logo-transparent.png" alt="Modern Davet"></a>
+
+    <div class="nav-links">
+      <a href="#templates">Şablonlar</a>
+      <a href="#features">Özellikler</a>
+      <a href="#pricing">Fiyatlar</a>
+      <a href="#process">Süreç</a>
+      <a href="#contact">İletişim</a>
+    </div>
+
+    <a class="nav-cta" href="https://wa.me/905523661406?text=Merhaba%2C%20Modern%20Davet%20i%C3%A7in%20teklif%20almak%20istiyorum." target="_blank">
+      Teklif Al
+    </a>
+  </nav>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-ring ring-one"></div>
+      <div class="hero-ring ring-two"></div>
+
+      <div class="hero-content">
+        <p class="kicker">Premium Dijital Davetiye Stüdyosu</p>
+
+        <h1>
+          Bir linkten daha fazlası.
+          <span>Davetiyeniz bir deneyime dönüşsün.</span>
+        </h1>
+
+        <p class="hero-copy">
+          Sıradan bir davetiye linki değil; çiftlere özel hazırlanmış, kendi alan adıyla
+          yayınlanan premium web davetiyesi deneyimi. Müzik, animasyon, geri sayım,
+          konum, RSVP ve fotoğraf/video yükleme desteğiyle.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#pricing" class="primary-btn">Paketleri İncele</a>
+          <a href="#templates" class="ghost-btn">Demoları Gör</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>3</strong>
+            <span>Premium Paket</span>
+          </div>
+          <div>
+            <strong>24s</strong>
+            <span>Hızlı Teslim Opsiyonu</span>
+          </div>
+          <div>
+            <strong>∞</strong>
+            <span>WhatsApp Paylaşımı</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-device" data-speed="0.35">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="screen-top">ASLI & KEREM</div>
+            <div class="screen-envelope"></div>
+            <div class="screen-title">Luxury Wedding</div>
+            <div class="screen-count">
+              <span>145</span>
+              <span>08</span>
+              <span>22</span>
+              <span>19</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-card fc-one">
+          <span>♪</span>
+          Müzikli Davetiye
+        </div>
+
+        <div class="floating-card fc-two">
+          <span>📍</span>
+          Harita & Konum
+        </div>
+
+        <div class="floating-card fc-three">
+          <span>☁</span>
+          Fotoğraf Yükleme
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-section">
+      <p>Her çift için kişiselleştirilebilir, hosting dahil özel web sitesi deneyimi</p>
+      <div class="trust-line">
+        <span>Animasyon</span>
+        <span>Müzik</span>
+        <span>RSVP</span>
+        <span>Fotoğraf Yükleme</span>
+        <span>Google Maps</span>
+        <span>WhatsApp Preview</span>
+        <span>Hosting Dahil</span>
+        <span>Özel Alan Adı</span>
+      </div>
+    
+</section>
+
+    <section class="section personal-site" id="personal">
+      <div class="personal-card">
+        <div class="personal-copy">
+          <p class="kicker">Bizi ayıran en güçlü fark</p>
+          <h2>Davetiye değil, size özel bir düğün web sitesi.</h2>
+          <p>
+            Modern Davet’te her çift için kişiselleştirilebilir özel bir web sitesi hazırlanır.
+            İsimleriniz, tarihiniz, mekanınız, renkleriniz, müziğiniz ve hikayeniz davetiyeye özel işlenir.
+            Böylece misafirlerinize sadece bir link değil; size ait, prestijli ve hatırlanabilir bir deneyim gönderirsiniz.
+          </p>
+
+          <div class="domain-examples">
+            <span>keremaslievleniyoruz.com.tr</span>
+            <span>ferhatsirin.com.tr</span>
+            <span>aslikerem.com.tr</span>
+          </div>
+        </div>
+
+        <div class="domain-card">
+          <div class="domain-top">Örnek kişisel alan adı</div>
+          <div class="domain-name">asli<span>kerem</span>.com.tr</div>
+          <p>Hosting paketlere dahildir. Alan adı tercihi müsaitlik durumuna göre belirlenir.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section templates" id="templates">
+      <div class="section-header">
+        <p class="kicker">Hazır Premium Koleksiyon</p>
+        <h2>Her zevke uygun premium davetiye stilleri.</h2>
+        <p>
+          Sadece isim ve tarih değiştiren basit şablonlar değil; her paket kendi atmosferi,
+          animasyonu ve sahne diliyle ayrı bir deneyim sunar.
+        </p>
+      </div>
+
+      <div class="template-grid">
+        <article class="template-card dark-card">
+          <div class="template-preview preview-1">
+            <div class="template-name">Ferhat & Şirin</div>
+            <div class="template-line"></div>
+            <div class="template-date">07.07.2026</div>
+          </div>
+          <div class="template-body">
+            <span class="tag">Davetiye-1</span>
+            <h3>Black Gold Luxury</h3>
+            <p>
+              Siyah ve gold tonlarda güçlü, klasik, lüks düğün davetiyesi. Geri sayım,
+              isimler, tarih, mekan ve konum odaklı net paket.
+            </p>
+          </div>
+        </article>
+
+        <article class="template-card light-card">
+          <div class="template-preview preview-2">
+            <div class="template-flower">✿</div>
+            <div class="template-name">İlayda & Mert</div>
+            <div class="template-date">04.04.2027</div>
+          </div>
+          <div class="template-body">
+            <span class="tag">Davetiye-2</span>
+            <h3>White Gold Floral</h3>
+            <p>
+              Beyaz/krem romantik yapı. Davetiye-1’e ek olarak müzik ve fotoğraf/video
+              yükleme alanı içerir.
+            </p>
+          </div>
+        </article>
+
+        <article class="template-card premium-card">
+          <div class="template-preview preview-3 preview-3-fixed">
+            <div class="envelope-mini"></div>
+            <div class="template-under">
+              <div class="template-name">Aslı & Kerem</div>
+              <div class="template-date">06.06.2026</div>
+            </div>
+          </div>
+          <div class="template-body">
+            <span class="tag">Davetiye-3</span>
+            <h3>Cinematic Envelope Experience</h3>
+            <p>
+              En premium paket. Zarf açılışı, sahne geçişleri, müzik, RSVP, fotoğraf yükleme,
+              harita ve özel atmosfer animasyonları.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section showreel">
+      <div class="showreel-card">
+        <div class="showreel-visual">
+          <div class="play-circle">▶</div>
+        </div>
+
+        <div class="showreel-text">
+          <p class="kicker">Wow Etkisi</p>
+          <h2>Link açıldığı anda kalite farkı hissedilsin.</h2>
+          <p>
+            Davetiyeyi sadece bilgi sayfası gibi değil; açılış sahnesi, hareketli atmosfer,
+            premium tipografi ve güçlü mobil deneyimle sunuyoruz.
+          </p>
+
+          <div class="mini-list">
+            <span>Sealed envelope intro</span>
+            <span>Gold particle effects</span>
+            <span>Smooth scroll motion</span>
+            <span>Luxury mobile layout</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="section-header">
+        <p class="kicker">Sadece güzel değil, işlevsel</p>
+        <h2>Misafirlerin gerçekten kullanacağı özellikler.</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⏳</div>
+          <h3>Canlı Geri Sayım</h3>
+          <p>Düğün tarihine kalan gün, saat, dakika ve saniye otomatik hesaplanır.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📍</div>
+          <h3>Konum & Yol Tarifi</h3>
+          <p>Google Maps gömülü harita ve tek tıkla yol tarifi butonu.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">♪</div>
+          <h3>Müzik Deneyimi</h3>
+          <p>Romantik, premium ve kullanıcı kontrollü müzik butonu.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">☁</div>
+          <h3>Fotoğraf / Video Yükleme</h3>
+          <p>Misafirlerin anılarını yükleyebileceği özel paylaşım alanı.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">✉</div>
+          <h3>Katılım Bildirimi</h3>
+          <p>Katılıyorum, katılamıyorum, kişi sayısı ve not alanı.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Mobil Öncelikli Tasarım</h3>
+          <p>WhatsApp ve Instagram tarayıcılarında güçlü görünüm.</p>
+        </div>
+
+        <div class="feature-card standout-feature">
+          <div class="feature-icon">🌐</div>
+          <h3>Kişiye Özel Web Sitesi</h3>
+          <p>Çiftin ismine özel sayfa yapısı, özel URL mantığı ve kişiselleştirilebilir içerik.</p>
+        </div>
+
+        <div class="feature-card standout-feature">
+          <div class="feature-icon">☁</div>
+          <h3>Hosting Dahil</h3>
+          <p>Davetiye yayına hazır teslim edilir. Teknik kurulum yükü müşteriye bırakılmaz.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="section-header">
+        <p class="kicker">Net Paketler</p>
+        <h2>Fiyatlandırma</h2>
+        <p>Her paket, müşterinin ihtiyacına göre net ayrılmıştır. Karmaşa yok.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <article class="price-card">
+          <div class="price-head">
+            <span>Davetiye-1</span>
+            <h3>Essential Luxury</h3>
+          </div>
+
+          <div class="price">₺2.000</div>
+
+          <p class="price-desc">
+            İsim, tarih, geri sayım, mekan, konum ve hosting dahil premium başlangıç paketi.
+          </p>
+
+          <ul>
+            <li>İsimler & tarih alanı</li>
+            <li>Canlı geri sayım</li>
+            <li>Mekan / salon bilgisi</li>
+            <li>Google Maps konum</li>
+            <li>Mobil uyumlu tasarım</li>
+            <li>WhatsApp paylaşım uyumu</li>
+            <li>Hosting hizmeti dahil</li>
+            <li>Kişiselleştirilebilir içerik</li>
+          </ul>
+
+          <a href="https://wa.me/905523661406?text=Davetiye-1%20paketi%20i%C3%A7in%20teklif%20almak%20istiyorum." target="_blank" class="price-btn">
+            Bu Paketi Seç
+          </a>
+        </article>
+
+        <article class="price-card featured">
+          <div class="badge">Popüler</div>
+
+          <div class="price-head">
+            <span>Davetiye-2</span>
+            <h3>Romantic Plus</h3>
+          </div>
+
+          <div class="price">₺3.000</div>
+
+          <p class="price-desc">
+            Davetiye-1’e ek olarak müzik, fotoğraf/video yükleme ve daha zengin kişisel web sitesi alanı içerir.
+          </p>
+
+          <ul>
+            <li>Davetiye-1’deki tüm özellikler</li>
+            <li>Müzik başlat/durdur butonu</li>
+            <li>Fotoğraf/video yükleme alanı</li>
+            <li>Romantik premium animasyonlar</li>
+            <li>Soft geçiş efektleri</li>
+            <li>Daha zengin sayfa akışı</li>
+            <li>Hosting hizmeti dahil</li>
+            <li>Çifte özel web sitesi düzeni</li>
+          </ul>
+
+          <a href="https://wa.me/905523661406?text=Davetiye-2%20paketi%20i%C3%A7in%20teklif%20almak%20istiyorum." target="_blank" class="price-btn">
+            Bu Paketi Seç
+          </a>
+        </article>
+
+        <article class="price-card elite">
+          <div class="price-head">
+            <span>Davetiye-3</span>
+            <h3>Signature Experience</h3>
+          </div>
+
+          <div class="price">Özel Teklif</div>
+
+          <p class="price-desc">
+            Zarf açılımı, sahne geçişleri, özel animasyonlar, hosting ve en üst seviye kişiye özel web sitesi deneyimi.
+          </p>
+
+          <ul>
+            <li>Zarf açılış animasyonu</li>
+            <li>Cinematic giriş deneyimi</li>
+            <li>Müzik, RSVP, konum, upload</li>
+            <li>Özel tema atmosferi</li>
+            <li>Gold particle / flower / snow efektleri</li>
+            <li>En üst seviye marka hissi</li>
+            <li>Hosting hizmeti dahil</li>
+            <li>Özel alan adı yönlendirme desteği</li>
+            <li>Çifte özel konsept tasarım</li>
+          </ul>
+
+          <a href="https://wa.me/905523661406?text=Davetiye-3%20premium%20paket%20i%C3%A7in%20teklif%20almak%20istiyorum." target="_blank" class="price-btn">
+            Özel Teklif Al
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="section-header">
+        <p class="kicker">Nasıl ilerliyoruz?</p>
+        <h2>Basit, hızlı, kontrollü süreç.</h2>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-item">
+          <span>01</span>
+          <h3>Bilgiler Alınır</h3>
+          <p>İsimler, tarih, saat, salon, konum, alan adı tercihi ve istenen tema belirlenir.</p>
+        </div>
+
+        <div class="process-item">
+          <span>02</span>
+          <h3>Tasarım Hazırlanır</h3>
+          <p>Seçilen pakete göre özel dijital davetiye oluşturulur.</p>
+        </div>
+
+        <div class="process-item">
+          <span>03</span>
+          <h3>Revize Edilir</h3>
+          <p>Metin, renk, mekan ve detay kontrolleri yapılır.</p>
+        </div>
+
+        <div class="process-item">
+          <span>04</span>
+          <h3>Link Teslim Edilir</h3>
+          <p>Hosting kurulumu yapılır; paylaşıma hazır özel bağlantı WhatsApp ve Instagram için optimize edilir.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="testimonial-card">
+        <p class="quote">
+          “Davetiyemiz klasik bir link gibi değil, gerçekten özel bir deneyim gibi hissettirdi.”
+        </p>
+        <span>Modern Davet müşterileri için hedeflenen deneyim</span>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <p class="kicker">Sıra sizin davetiyenizde</p>
+        <h2>Premium dijital davetiyenizi birlikte hazırlayalım.</h2>
+        <p>
+          İsim, tarih, düğün salonu ve istediğiniz alan adı fikrini WhatsApp’tan gönderin; size özel web davetiyenizi
+          hosting dahil yayına hazır şekilde hazırlayalım.
+        </p>
+
+        <div class="contact-actions">
+          <a href="https://wa.me/905523661406?text=Merhaba%2C%20Modern%20Davet%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" class="primary-btn">
+            WhatsApp’tan Bilgi Al
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a href="#home" class="logo logo-img"><img src="./modern-davet-logo-transparent.png" alt="Modern Davet"></a>
+      <p>Premium dijital davetiye deneyimleri.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#templates">Şablonlar</a>
+      <a href="#pricing">Fiyatlar</a>
+      <a href="#contact">İletişim</a>
+    </div>
+
+    <p class="copyright">
+      © 2026 Modern Davet. Tüm hakları saklıdır.
+    </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
